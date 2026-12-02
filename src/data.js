@@ -9,9 +9,7 @@ export const ME = {
   linkedin: "https://www.linkedin.com/in/maria-christina-castillejo",
   location: "Santa Rosa, Laguna, Philippines",
   about: [
-    "I’m a 4th-year BSIT student at Asia Technological School of Science and Arts. I’m looking for a data analytics role where I can grow my skills in data cleaning, visualization, and interpretation, and use data to support better decisions.",
-    "I also lead system development projects, from planning to testing. I can troubleshoot problems and handle basic system administration.",
-    "I work across the system development process: planning workflows, building frontend and backend features, improving the user experience, testing and debugging, and documenting the finished system.",
+    "4th year BSIT student seeking a Data Analytics role to further develop skills in data analysis tools and techniques, data cleaning, visualization, and interpretation. Eager to gain hands-on industry experience, expand knowledge of data-driven decision-making, and provide meaningful insights to support organizational performance. Equipped with basic system administration skills and a strong foundation in technology, with a passion for learning new tools, solving problems, and using data to improve business processes and operational efficiency.",
   ],
   skills: [
     { group: "Data analytics", items: ["Data cleaning", "Data processing", "Data interpretation"] },
