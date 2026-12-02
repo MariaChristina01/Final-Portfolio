@@ -34,10 +34,9 @@ export const ME = {
       ],
       desc: "A curriculum mapping platform designed for academic pathway visualization.",
       points: [
-        "Led the full-stack development and project planning.",
-        "Managed project workflows, feature planning, and task delegation for smooth progress and timely delivery.",
-        "Built a scalable frontend and backend for curriculum data, subject prerequisites, and student records.",
-        "Coordinated UI/UX improvements and system optimization to make it more intuitive and user-friendly.",
+        "Built and integrated the data pipeline powering the platform, combining alumni and industry survey responses with scraped job market demand data to compute curriculum alignment scores and competency gaps.",
+        "Developed system functions for data processing, scoring logic, and gap-severity analysis that feed the Dean's Curriculum Intelligence dashboard.",
+        "Led the capstone paper documentation, including system requirements, methodology, and final manuscript, while supporting flexible development tasks across the team.",
       ],
     },
     {
@@ -50,10 +49,9 @@ export const ME = {
       ],
       desc: "A self-service kiosk system for coffee shop ordering and payment.",
       points: [
-        "Led the development and overall project management.",
-        "Oversaw system architecture, feature implementation, and workflow design to improve ordering efficiency.",
-        "Developed interactive ordering interfaces and backend transaction handling for real-time order management.",
-        "Collaborated on system testing and optimization for a smooth, responsive kiosk experience.",
+        "Designed the user interface for the kiosk and cashier POS dashboard, including menu categories, order cart, and payment method selection (cash, card, online).",
+        "Developed system functions for ingredient inventory management, tracking stock levels to support menu availability and order processing.",
+        "Contributed to the ordering and payment workflow that lets customers browse the menu, place orders, and pay without staff assistance.",
       ],
     },
     {
